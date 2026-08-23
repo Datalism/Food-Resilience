@@ -6,9 +6,11 @@ version: "0.1.1"
 license: "Apache-2.0"
 
 authors:
-  - given-names: "Joe"
-    family-names: "Johnson"
+  - given-names: "Catherine"
+    family-names: "Mulligan"
     affiliation: "Digital Crossroads"
+
+doi: "10.5281/zenodo.22072251"
 
 abstract: "An open research reference implementation for federated food-system resilience, demonstrating how autonomous food-system actors can coordinate while retaining commercial, organisational and public decision authority."
 
