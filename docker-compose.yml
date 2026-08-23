@@ -2,9 +2,9 @@ services:
   db:
     image: postgis/postgis:16-3.4
     environment:
-      POSTGRES_DB: foodresilience
-      POSTGRES_USER: foodresilience
-      POSTGRES_PASSWORD: research-only-change-me
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U foodresilience -d foodresilience"]
       interval: 5s
@@ -13,9 +13,9 @@ services:
     volumes:
       - frn_pgdata:/var/lib/postgresql/data
   node:
-    build: .
+     build: .
     environment:
-      DATABASE_URL: postgresql+psycopg://foodresilience:research-only-change-me@db:5432/foodresilience
+      DATABASE_URL: ${DATABASE_URL}
     ports:
       - "8000:8000"
     depends_on:
