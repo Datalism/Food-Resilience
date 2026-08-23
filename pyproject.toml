@@ -1,0 +1,9 @@
+[project]
+name = "food-resilience-node"
+version = "0.1.0"
+description = "Research reference implementation for federated food-system resilience"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

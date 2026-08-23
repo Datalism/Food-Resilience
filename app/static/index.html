@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Food Resilience Node v0.1</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#f4f6f3;color:#172018}.wrap{max-width:1100px;margin:auto;padding:28px}.hero{background:#fff;border-radius:18px;padding:24px;box-shadow:0 1px 8px #0001}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 6px #0001}.n{font-size:30px;font-weight:700}.small{font-size:13px;color:#52605a}.boundary{border-left:5px solid #394b41;padding-left:14px}button{padding:10px 14px;border-radius:9px;border:0;background:#253a2d;color:white;cursor:pointer}select{padding:8px;width:100%}pre{white-space:pre-wrap;background:#101712;color:#dbe8df;padding:14px;border-radius:10px;max-height:360px;overflow:auto}</style>
+</head>
+<body><div class="wrap">
+<div class="hero"><div class="small">DIGITAL CROSSROADS / RESEARCH PROTOTYPE</div><h1>Food Resilience Node v0.1</h1>
+<p class="boundary"><strong>Decision boundary:</strong> this software discovers and proposes. It does not autonomously allocate food, commit producer inventory, activate emergency rules, or exercise public authority. Those decisions are retained by identified people and organisations and written to the decision audit.</p></div>
+<div class="grid">
+<div class="card"><div class="small">POLICY MODE</div><div id="mode" class="n">-</div></div>
+<div class="card"><div class="small">OPEN OFFERS</div><div id="offers" class="n">-</div></div>
+<div class="card"><div class="small">OPEN NEEDS</div><div id="needs" class="n">-</div></div>
+<div class="card"><div class="small">ACTIVE DISRUPTIONS</div><div id="disruptions" class="n">-</div></div>
+</div>
+<div class="card"><h2>Generate a recommendation</h2><p>Select an open need. The algorithm will return a supplier bundle, but nothing will be committed.</p><select id="needSelect"></select><p><button onclick="propose()">Propose match</button></p><pre id="out">Load the synthetic demo data, then choose a need.</pre></div>
+<div class="card"><h2>Useful endpoints</h2><p><code>/docs</code> API explorer · <code>/decisions</code> human decision audit · <code>/federation/export</code> illustrative DFC mapping · <code>/traceability/decisions</code> illustrative EPCIS mapping</p></div>
+</div>
+<script>
+async function load(){let d=await (await fetch('/dashboard')).json();mode.textContent=d.policy_mode;offers.textContent=d.open_offers;needs.textContent=d.open_needs;disruptions.textContent=d.active_disruptions;let ns=await (await fetch('/needs')).json();needSelect.innerHTML=ns.filter(x=>x.status==='open').map(x=>`<option value="${x.id}">${x.organisation}: ${x.quantity} ${x.unit} ${x.product}</option>`).join('')}
+async function propose(){let r=await fetch('/matches/propose',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({need_id:needSelect.value,policy_mode:mode.textContent})});out.textContent=JSON.stringify(await r.json(),null,2)}load();
+</script></body></html>

@@ -1,0 +1,15 @@
+{
+  "description": "Synthetic actors used by app.seed. Names and quantities are fictional and intended only for software demonstration.",
+  "regions": ["Stockholm", "Södermanland", "Östergötland", "Västmanland"],
+  "actors": [
+    {"name":"Sörmland Farm Cooperative","type":"producer","region":"Södermanland"},
+    {"name":"Östergötland Growers","type":"producer","region":"Östergötland"},
+    {"name":"Västmanland Farm Group","type":"producer","region":"Västmanland"},
+    {"name":"Mälardalen Food Hub","type":"hub","region":"Stockholm"},
+    {"name":"Stockholm Municipal Kitchens","type":"municipality","region":"Stockholm"},
+    {"name":"Regional Hospital","type":"hospital","region":"Stockholm"},
+    {"name":"Nordic Cold Store","type":"warehouse","region":"Stockholm"},
+    {"name":"Lake Freight Cooperative","type":"logistics","region":"Stockholm"}
+  ],
+  "note": "No real organisation or farmer data is implied by these synthetic names."
+}
