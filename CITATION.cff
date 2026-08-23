@@ -1,2 +1,22 @@
-version: "0.1.0"
-date-released: 2026-08-23
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Food Resilience Node"
+type: software
+version: "0.1.1"
+license: "Apache-2.0"
+
+authors:
+  - given-names: "Joe"
+    family-names: "Johnson"
+    affiliation: "Digital Crossroads"
+
+abstract: "An open research reference implementation for federated food-system resilience, demonstrating how autonomous food-system actors can coordinate while retaining commercial, organisational and public decision authority."
+
+keywords:
+  - food resilience
+  - food systems
+  - federated systems
+  - digital infrastructure
+  - dynamic strategic networks
+  - supply chain resilience
+  - decision sovereignty
