@@ -71,6 +71,11 @@ See `docs/decision-rights.md`. In brief:
 - Multi-node signed federation and policy negotiation.
 
 ## Research references
+### Software DOI
+
+Food Resilience Node v0.1.1  
+Digital Crossroads, 2026  
+DOI: https://doi.org/10.5281/zenodo.22072251
 
 - Digital Crossroads (2026), *Resilient Food Systems in an Age of Compound Shocks: Climate, conflict and the case for digitally federated food infrastructure in Sweden and Europe*.
 - Mulligan, C., Kumar, S. G., & Berti, G. (2025), *Community-Based Resilience: Digital Technologies for Living within Planetary Boundaries*, Technological Forecasting & Social Change. Preprint: arXiv:2411.00682.
