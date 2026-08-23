@@ -4,7 +4,7 @@
 
 This repository demonstrates a minimum digital coordination layer for federated food systems. It is designed to accompany the Digital Crossroads report *Resilient Food Systems in an Age of Compound Shocks* (2026) and to make one part of the architecture proposed there executable.
 
-The design is also explicitly related to Mulligan, Kumar & Berti's research on community-based resilience and **dynamic strategic networks**: autonomous actors publish limited information about offers, needs and capabilities; software discovers feasible temporary networks; decision authority remains with the relevant people and institutions.
+The design is also explicitly related to Mulligan, Kumar & Berti's research on community-based resilience https://doi.org/10.1016/j.techsoc.2025.102915 and **dynamic strategic networks**: autonomous actors publish limited information about offers, needs and capabilities; software discovers feasible temporary networks; decision authority remains with the relevant people and institutions.
 
 ## The key rule
 
