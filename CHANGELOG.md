@@ -5,6 +5,12 @@ All notable changes to Food Resilience Node will be documented in this file.
 
 The project uses semantic versioning where practical.
 
+## [0.1.1] - 2026-08-23
+
+### Fixed
+
+- corrected and simplified CITATION.cff metadata for Zenodo archiving
+
 ## [Unreleased]
 
 ### Planned
