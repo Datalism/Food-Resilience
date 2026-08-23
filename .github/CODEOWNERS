@@ -1,0 +1,18 @@
+# Default owner for the repository
+* @Datalism
+
+# Governance and project identity
+/GOVERNANCE.md @Datalism@Datalism
+@yourusername
+/LICENSE @Datalism
+/NOTICE @Datalism
+/CITATION.cff @Datalism
+/SECURITY.md @Datalism
+/CONTRIBUTING.md @Datalism
+
+# Core architecture and standards
+/docs/ @Datalism
+/standards/@Datalism
+
+# Repository governance
+/.github/ @Datalism
