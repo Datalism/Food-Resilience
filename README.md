@@ -1,5 +1,7 @@
 # Food Resilience Node v0.1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22072251.svg)](https://doi.org/10.5281/zenodo.22072251)
+
 **Status: research prototype / reference implementation. Not for operational food-security decision-making.**
 
 This repository demonstrates a minimum digital coordination layer for federated food systems. It is designed to accompany the Digital Crossroads report *Resilient Food Systems in an Age of Compound Shocks* (2026) and to make one part of the architecture proposed there executable.
