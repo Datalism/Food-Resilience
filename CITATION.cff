@@ -1,2 +1,49 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Food Resilience Node"
+type: software
 version: "0.1.0"
 date-released: 2026-08-23
+license: Apache-2.0
+
+authors:
+  - given-names: "Catherine"
+    family-names: "Mulliga "
+
+repository-code: "https://github.com/Datalism/food-resilience-node"
+url: "https://github.com/Datalism/food-resilience-node"
+
+abstract: "An open research reference implementation for federated food-system resilience, demonstrating how autonomous food-system actors can coordinate while retaining commercial, organisational and public decision authority."
+
+keywords:
+  - food resilience
+  - food systems
+  - federated systems
+  - digital infrastructure
+  - dynamic strategic networks
+  - supply chain resilience
+  - decision sovereignty
+
+references:
+  - type: report
+    title: "Resilient Food Systems in an Age of Compound Shocks: Climate, conflict and the case for digitally federated food infrastructure in Sweden and Europe"
+    year: 2026
+    authors:
+      - name: "Digital Crossroads"
+
+  - type: article
+    title: "Community-Based Resilience: Digital technologies for living within Planetary Boundaries"
+    year: 2025
+    journal: "Technology in Society"
+    volume: 82
+    doi: "10.1016/j.techsoc.2025.102915"
+    authors:
+      - given-names: "Catherine"
+        family-names: "Mulligan"
+      - given-names: "Seema Gadh"
+        family-names: "Kumar"
+      - given-names: "Giaime"
+        family-names: "Berti"
+
+orcid: "https://orcid.org/0000-0003-3117-9528"
